@@ -4,6 +4,9 @@ Writes one short plan (<=900 chars) to /output/entry.txt.
 Deterministic: no network, no clock, no randomness, no input.
 """
 
+# Rebuilt 9 Dec 2026 in a fresh session started after the 08:00 WIB opening;
+# entry text unchanged (winner A1, 689 chars). Two realism fixes kept:
+# booking page "turns missed calls into bookings"; 12 replies to 4 yeses.
 import os
 
 TEXT = """Day 1: tell your agent to list 200 plumbers and electricians in your city with no online booking, and find the owner's email for each. Cost: $0, free tiers only.
